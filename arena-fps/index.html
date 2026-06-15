@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena FPS — 1v1</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div id="top-bar">
+      <div class="stat">
+        <span class="label">YOU</span>
+        <div class="health-bar"><div id="player-health" class="health-fill"></div></div>
+        <span id="player-hp-text">100</span>
+      </div>
+      <div id="score">ROUND 1</div>
+      <div class="stat enemy-stat">
+        <span class="label">BOT</span>
+        <div class="health-bar"><div id="enemy-health" class="health-fill enemy"></div></div>
+        <span id="enemy-hp-text">100</span>
+      </div>
+    </div>
+    <div id="crosshair">+</div>
+    <div id="ammo">READY</div>
+  </div>
+
+  <div id="start-screen">
+    <h1>ARENA FPS</h1>
+    <p class="tagline">1v1 against the arena bot</p>
+    <div class="controls-box">
+      <h2>Controls</h2>
+      <ul>
+        <li><kbd>↑</kbd> Move forward</li>
+        <li><kbd>↓</kbd> Move backward</li>
+        <li><kbd>←</kbd> Turn left</li>
+        <li><kbd>→</kbd> Turn right</li>
+        <li><kbd>Space</kbd> Shoot</li>
+      </ul>
+    </div>
+    <button id="start-btn">ENTER ARENA</button>
+  </div>
+
+  <div id="game-over" class="hidden">
+    <h1 id="result-title">VICTORY</h1>
+    <p id="result-subtitle">The bot has been eliminated</p>
+    <button id="restart-btn">PLAY AGAIN</button>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
